@@ -12,4 +12,14 @@ public class Personaje {
         Personaje jugador = new Personaje("Trevor", 500);
         jugador.mostrarInfo();
     }
+    public class Main {
+    public static void main(String[] args) {
+
+        String nombre = "Trevor";
+        int cantidad = 100;
+
+        // Llamar al método de la otra clase:
+        gestiondinero.gastarDinero(nombre, cantidad);
+    }
+}
 }
